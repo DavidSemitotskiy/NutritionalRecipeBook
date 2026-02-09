@@ -1,0 +1,6 @@
+enum RECIPE_MODAL_ACTION_ENUM {
+  CREATE,
+  UPDATE
+}
+
+export default RECIPE_MODAL_ACTION_ENUM;
