@@ -1,0 +1,41 @@
+.create-recipe-form {
+  width: 54em;
+  padding: 1em;
+  border-radius: 1em;
+  background-color: #ffffff;
+}
+
+.close-button {
+  margin-top: 1em;
+  width: 100%;
+  padding: 0.7em;
+  background-color: #9fa19f;
+  color: white;
+  border: none;
+  border-radius: 0.5em;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.navigation-buttons {
+  position: relative;
+  width: 100%;
+}
+
+.previous-step {
+  position: absolute;
+  left: 0;
+}
+
+.next-step {
+  position: absolute;
+  right: 0;
+}
+
+.previous-step, .next-step {
+  font-size: 2em;
+}
+
+.cooking-step input, .recipe-ingredient input {
+  margin-right: 0.4em;
+}

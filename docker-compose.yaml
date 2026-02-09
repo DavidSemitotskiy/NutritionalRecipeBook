@@ -1,0 +1,40 @@
+services:
+  nutritionalrecipebookdb:
+    container_name: nutritionalrecipebook_db
+    image: mcr.microsoft.com/mssql/server:2019-latest
+    ports:
+      - 8002:1433
+    env_file:
+      - path: ./nutritionalrecipebookdb.env
+    networks:
+      - nutritionalrecipebookapp
+    volumes:
+      - nutritionalrecipebookdata:/var/opt/mssql
+  nutritionalrecipebookui:
+    container_name: nutritionalrecipebook_ui
+    build:
+      context: ./nutritional-recipe-book-ui
+      dockerfile: Dockerfile
+    ports:
+      - 3000:3000
+    env_file:
+      - nutritionalrecipebookui.env
+    networks:
+      - nutritionalrecipebookapp
+  nutritionalrecipebookapi:
+    container_name: nutritionalrecipebook_api
+    build:
+      context: ./NutritionalRecipeBook/src
+      dockerfile: NutritionalRecipeBook.Api/Dockerfile
+    ports:
+      - 7226:8080
+    env_file:
+      - path: ./nutritionalrecipebookapi.env
+    depends_on:
+      - nutritionalrecipebookdb
+    networks:
+      - nutritionalrecipebookapp
+networks:
+  nutritionalrecipebookapp:
+volumes:
+  nutritionalrecipebookdata:

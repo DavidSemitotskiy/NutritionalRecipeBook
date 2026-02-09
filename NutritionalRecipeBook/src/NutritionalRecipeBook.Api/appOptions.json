@@ -1,0 +1,19 @@
+{
+  "UpdatePhotoFunctionOptions": {
+    "Uri": "https://neu-update-recipe-photo-function.azurewebsites.net"
+  },
+  "BlobStorageOptions": {
+    "Uri": "https://weurecipebookstorage.blob.core.windows.net",
+    "PhotosContainer": "recipe-images"
+  },
+  "NutritionixApiOptions": {
+    "HostDomain": "https://trackapi.nutritionix.com"
+  },
+  "KeyVaultOptions": {
+    "Uri": "https://weu-recipe-book-keyvault.vault.azure.net",
+    "ReloadIntervalInMinutes": 15
+  },
+  "IdentityServerOptions": {
+    "Uri": "https://localhost:5001"
+  }
+}
