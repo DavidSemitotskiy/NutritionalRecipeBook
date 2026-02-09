@@ -1,0 +1,1 @@
+﻿SELECT * FROM dbo.ShoppingList WHERE Id = @Id;

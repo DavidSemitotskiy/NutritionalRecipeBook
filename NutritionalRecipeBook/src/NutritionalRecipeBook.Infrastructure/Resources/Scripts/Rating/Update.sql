@@ -1,0 +1,1 @@
+﻿UPDATE dbo.Rating SET Score = @Score WHERE Id = @Id;

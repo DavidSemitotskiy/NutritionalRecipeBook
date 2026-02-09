@@ -1,0 +1,20 @@
+export const BASE_URL = process.env.REACT_APP_BASE_URL!;
+export const BASE_IDENTITY_SERVER_URL = process.env.REACT_APP_IDENTITY_SERVER_BASE_URL!;
+export const BASE_API_URL = BASE_URL + "/api";
+export const RECIPES_URL = BASE_API_URL + "/recipe/recipes";
+export const SEARCH_RECIPES_URL = BASE_API_URL + "/recipe/recipes/search";
+export const CREATE_RECIPE_URL = BASE_API_URL + "/recipe/recipes";
+export const DELETE_RECIPE_URL = BASE_API_URL + "/recipe/recipes/:id"
+export const UPDATE_RECIPE_URL = BASE_API_URL + "/recipe/recipes/:id";
+export const EXPORT_RECIPES_URL = BASE_API_URL + "/filerecipe/recipes/export";
+export const IMPORT_RECIPES_URL = BASE_API_URL + "/filerecipe/recipes/import";
+export const SHOPPING_LIST_URL = BASE_API_URL + "/shoppinglist";
+export const ADD_INGREDIENTS_TO_SHOPPING_LIST_URL = BASE_API_URL + "/shoppinglist/ingredients";
+export const NOTIFICATION_HUB_URL = BASE_URL + "/notification";
+export const COMMENT_HUB_URL = BASE_URL + "/comment";
+export const ADD_COMMENT_URL = BASE_API_URL + "/comment/:recipeId/comments";
+export const ADD_RATING_URL = BASE_API_URL + "/rating/:recipeId/ratings";
+export const UPDATE_RATING_URL = BASE_API_URL + "/rating/:recipeId/ratings";
+
+export const NOTIFY_USER_HUB_ENDPOINT = "NotifyUser";
+export const SEND_COMMENT_HUB_ENDPOINT = "SendComment";

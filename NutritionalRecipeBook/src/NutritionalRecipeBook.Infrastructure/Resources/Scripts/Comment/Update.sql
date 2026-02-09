@@ -1,0 +1,1 @@
+﻿UPDATE dbo.Comment SET Content = @Content WHERE Id = @Id;

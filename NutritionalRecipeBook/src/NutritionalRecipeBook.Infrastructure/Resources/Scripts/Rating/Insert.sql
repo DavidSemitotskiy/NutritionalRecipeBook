@@ -1,0 +1,1 @@
+﻿INSERT INTO dbo.Rating (UserId, RecipeId, Score) OUTPUT INSERTED.Id VALUES (@UserId, @RecipeId, @Score);

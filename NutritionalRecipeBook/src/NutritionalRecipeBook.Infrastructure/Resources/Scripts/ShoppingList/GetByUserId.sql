@@ -1,0 +1,1 @@
+﻿SELECT * FROM dbo.ShoppingList LEFT JOIN dbo.ShoppingListIngredient ON dbo.ShoppingList.Id = dbo.ShoppingListIngredient.ShoppingListId WHERE UserId = @UserId;

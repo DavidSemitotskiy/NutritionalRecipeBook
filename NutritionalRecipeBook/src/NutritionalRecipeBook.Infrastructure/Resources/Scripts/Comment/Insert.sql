@@ -1,0 +1,1 @@
+﻿INSERT INTO dbo.Comment (UserId, RecipeId, Content) OUTPUT INSERTED.Id VALUES (@UserId, @RecipeId, @Content);

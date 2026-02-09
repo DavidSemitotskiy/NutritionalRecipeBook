@@ -1,0 +1,1 @@
+﻿WITH RecipeCTE AS (SELECT r.*, ROW_NUMBER() OVER (ORDER BY r.Id) AS RowNum FROM dbo.Recipe r {0}) SELECT r.*, ra.* FROM RecipeCTE r LEFT JOIN dbo.Rating ra ON r.Id = ra.RecipeId WHERE r.RowNum BETWEEN @StartRow AND @EndRow ORDER BY r.Id;

@@ -1,0 +1,1 @@
+﻿SELECT * FROM dbo.CookingStep WHERE RecipeId = @RecipeId;

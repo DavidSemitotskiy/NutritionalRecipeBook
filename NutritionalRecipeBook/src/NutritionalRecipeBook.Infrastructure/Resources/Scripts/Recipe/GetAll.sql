@@ -1,0 +1,1 @@
+﻿SELECT * FROM dbo.Recipe LEFT JOIN dbo.Rating ON dbo.Recipe.Id = dbo.Rating.RecipeId;

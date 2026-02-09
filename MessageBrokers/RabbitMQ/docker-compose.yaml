@@ -1,0 +1,9 @@
+services:
+  rabbitmq:
+    container_name: rabbitmq_server
+    image: rabbitmq:4.0-management-alpine
+    env_file:
+      - rabbitmq.env
+    ports:
+      - 5672:5672
+      - 15672:15672

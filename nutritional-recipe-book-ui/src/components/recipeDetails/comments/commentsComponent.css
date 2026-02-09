@@ -1,0 +1,16 @@
+.comments-container {
+  margin: 2em 0;
+  padding: 0;
+}
+
+.comments-container ul {
+  list-style: none;
+}
+
+.add-comment-button {
+  background-color: green;
+}
+
+.add-comment-button:disabled {
+  background-color: grey;
+}

@@ -1,0 +1,1 @@
+﻿SELECT * FROM dbo.Rating WHERE LOWER(UserId) = LOWER(@UserId) AND RecipeId = @RecipeId;

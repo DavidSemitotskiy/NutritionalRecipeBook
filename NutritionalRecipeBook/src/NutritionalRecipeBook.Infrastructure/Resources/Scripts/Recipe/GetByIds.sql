@@ -1,0 +1,1 @@
+﻿SELECT * FROM dbo.Recipe LEFT JOIN dbo.CookingStep ON dbo.Recipe.Id = dbo.CookingStep.RecipeId LEFT JOIN dbo.RecipeIngredient ON dbo.Recipe.Id = dbo.RecipeIngredient.RecipeId WHERE dbo.Recipe.Id IN @Ids;

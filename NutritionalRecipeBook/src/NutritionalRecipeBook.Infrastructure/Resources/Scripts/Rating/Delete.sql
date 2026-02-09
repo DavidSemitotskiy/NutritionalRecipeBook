@@ -1,0 +1,1 @@
+﻿DELETE FROM dbo.Rating WHERE Id = @Id;

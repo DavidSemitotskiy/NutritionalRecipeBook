@@ -1,0 +1,22 @@
+.recipe-card {
+  background-color: #f9f9f9;
+  width: 20em;
+  border-radius: 1em;
+  box-shadow: 0 0.4em 0.6em rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  text-align: center;
+  cursor: pointer;
+}
+
+.recipe-card img {
+  width: 100%;
+  height: 12em;
+  border-top-left-radius: 1em;
+  border-top-right-radius: 1em;
+  object-fit: cover;
+  border-bottom: 0.1em solid #ddd;
+}
+
+.recipe-info {
+  margin-top: 1em;
+}
