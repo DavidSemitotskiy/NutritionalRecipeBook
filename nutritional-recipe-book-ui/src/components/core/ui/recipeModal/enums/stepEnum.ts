@@ -1,0 +1,7 @@
+enum STEP_ENUM {
+  RECIPE,
+  RECIPE_INGREDIENT,
+  COOKING_STEP
+}
+
+export default STEP_ENUM;

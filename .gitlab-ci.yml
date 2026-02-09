@@ -1,0 +1,65 @@
+stages:
+  - build
+  - test
+  - publish
+
+variables:
+  DOTNET_VERSION: "8.0"
+  NODE_VERSION: "20.18.0"
+
+workflow:
+  rules:
+    - if: $CI_COMMIT_BRANCH == "master"
+    - if: $CI_COMMIT_BRANCH == "develop"
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_PIPELINE_SOURCE == "web"
+
+build-dotnet-projects:
+  stage: build
+  image: mcr.microsoft.com/dotnet/sdk:$DOTNET_VERSION
+  before_script:
+    - cd NutritionalRecipeBook/src
+  script:
+    - dotnet build --configuration "Release"
+  artifacts:
+    paths:
+      - "NutritionalRecipeBook/**/bin/"
+      - "NutritionalRecipeBook/**/obj/"
+
+build-react-project:
+  stage: build
+  image: node:$NODE_VERSION
+  before_script:
+    - cd nutritional-recipe-book-ui
+    - npm ci
+  script:
+    - npm run build
+  artifacts:
+    paths:
+      - "nutritional-recipe-book-ui/build/"
+
+test-dotnet-projects:
+  stage: test
+  image: mcr.microsoft.com/dotnet/sdk:$DOTNET_VERSION
+  dependencies:
+    - "build-dotnet-projects"
+  before_script:
+    - cd NutritionalRecipeBook/src
+  script:
+    - dotnet test --configuration "Release" --logger "html;logfilename=testResults.html" --filter "Category!=IntegrationTests"
+  artifacts:
+    paths:
+      - "NutritionalRecipeBook/tests/**/TestResults/"
+
+publish-dotnet-project:
+  stage: publish
+  image: mcr.microsoft.com/dotnet/sdk:$DOTNET_VERSION
+  dependencies:
+    - "build-dotnet-projects"
+  before_script:
+    - cd NutritionalRecipeBook/src
+  script:
+    - dotnet publish "./NutritionalRecipeBook.Api/NutritionalRecipeBook.Api.csproj" --configuration "Release"
+  artifacts:
+    paths:
+      - "NutritionalRecipeBook/src/NutritionalRecipeBook.Api/bin/Release/net8.0/publish/"

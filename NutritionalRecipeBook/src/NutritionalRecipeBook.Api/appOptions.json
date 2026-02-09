@@ -1,0 +1,32 @@
+{
+  "EmailSenderOptions": {
+    "FromEmail": "recipebook97@gmail.com",
+    "Host": "smtp.gmail.com",
+    "Port": 587,
+    "EnableSsl": true
+  },
+  "IdentityOptions": {
+    "Password": {
+      "RequireDigit": true,
+      "RequireUppercase": true,
+      "RequireLowercase": true,
+      "RequireNonAlphanumeric": true,
+      "RequiredLength": 6
+    },
+    "Tokens": {
+      "EmailConfirmationTokenProvider": "Email"
+    },
+    "User": {
+      "RequireUniqueEmail": true
+    },
+    "SignIn": {
+      "RequireConfirmedEmail": false
+    }
+  },
+  "ImageStorageOptions": {
+    "Url": "https://localhost:7226/images"
+  },
+  "NutritionixApiOptions": {
+    "HostDomain": "https://trackapi.nutritionix.com"
+  }
+}

@@ -1,0 +1,123 @@
+.form-group {
+  margin-bottom: 1em;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 1em;
+  font-weight: bold;
+}
+
+input, select {
+  box-sizing: border-box;
+  border: 0.1em solid #ccc;
+  border-radius: 0.5em;
+  padding: 0.7em;
+}
+
+.form-group input {
+  width: 100%;
+}
+
+.submit-button {
+  width: 100%;
+  padding: 0.7em;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 0.5em;
+  cursor: pointer;
+  font-weight: bold;
+  margin: 0;
+}
+
+.submit-button:hover {
+  background-color: #45a049;
+}
+
+.submit-button:disabled {
+  background-color: #ccc;
+  border: 0.1em solid #999;
+  color: #666;
+  cursor: not-allowed;
+}
+
+.error-message {
+  color: #d9534f;
+  background-color: #f2dede;
+  border: 0.1em solid #ebccd1;
+  padding: 0.7em;
+  border-radius: 0.5em;
+}
+
+.recipes-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3.4em;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 2em;
+  border-radius: 1em;
+  text-align: center;
+}
+
+.button {
+  border: 0.1em solid rgba(27, 31, 35, .15);
+  border-radius: 0.6em;
+  color: #fff;
+  cursor: pointer;
+  line-height: 1.5em;
+  padding: 0.6em 2em;
+}
+
+.delete-button {
+  background-color: #ee0808;
+}
+
+.delete-button:hover {
+  background-color: #680303;
+}
+
+.update-recipe-button {
+  background-color: #0832ee;
+}
+
+.update-recipe-button:hover {
+  background-color: #031268;
+}
+
+.add-ingredients-button {
+  background-color: #cbee08;
+}
+
+.add-ingredients-button:hover {
+  background-color: #f1bb07;
+}
+
+button, input[type=button], input[type=submit] {
+  margin: 0.5em;
+}
+
+.export-button {
+  padding: 0.8em 2em;
+  text-align: center;
+  color: #ffffff;
+  background-color: #f0b106;
+  border: none;
+  border-radius: 0.6em;
+  cursor: pointer;
+}
