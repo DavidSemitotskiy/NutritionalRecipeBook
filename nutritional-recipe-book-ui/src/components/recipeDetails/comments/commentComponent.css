@@ -1,0 +1,8 @@
+.comment-box {
+  background-color: #f9f9f9;
+  border: 0.1em solid #ddd;
+  border-radius: 1em;
+  padding: 1em;
+  box-shadow: 0 0.2em 0.4em rgba(0, 0, 0, 0.1);
+  margin-top: 0.5em;
+}
