@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RabbitMQ.Producer", "RabbitMQ.Producer\RabbitMQ.Producer.csproj", "{84364B99-0275-434A-B93C-9FBE52A5CAF3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RabbitMQ.Shared", "RabbitMQ.Shared\RabbitMQ.Shared.csproj", "{7CC2B3D9-91FC-4C48-AC11-51DFD92BCAD6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RabbitMQ.Consumer", "RabbitMQ.Consumer\RabbitMQ.Consumer.csproj", "{FACFF1F4-D2D2-4D1A-85F8-A6C2F37E8960}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{84364B99-0275-434A-B93C-9FBE52A5CAF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{84364B99-0275-434A-B93C-9FBE52A5CAF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{84364B99-0275-434A-B93C-9FBE52A5CAF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{84364B99-0275-434A-B93C-9FBE52A5CAF3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7CC2B3D9-91FC-4C48-AC11-51DFD92BCAD6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7CC2B3D9-91FC-4C48-AC11-51DFD92BCAD6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7CC2B3D9-91FC-4C48-AC11-51DFD92BCAD6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7CC2B3D9-91FC-4C48-AC11-51DFD92BCAD6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FACFF1F4-D2D2-4D1A-85F8-A6C2F37E8960}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FACFF1F4-D2D2-4D1A-85F8-A6C2F37E8960}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FACFF1F4-D2D2-4D1A-85F8-A6C2F37E8960}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FACFF1F4-D2D2-4D1A-85F8-A6C2F37E8960}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

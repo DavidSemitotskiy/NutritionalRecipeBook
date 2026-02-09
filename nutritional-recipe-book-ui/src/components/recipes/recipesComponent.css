@@ -1,0 +1,31 @@
+.recipes-page {
+  padding: 2em;
+}
+
+.create-recipe-button {
+  background-color: #2ea44f;
+  border: 0.1em solid rgba(27, 31, 35, .15);
+  border-radius: 0.6em;
+  color: #fff;
+  cursor: pointer;
+  line-height: 1.5em;
+  padding: 0.6em 2em;
+}
+
+.create-recipe-button:hover {
+  background-color: #2c974b;
+}
+
+.recipes-list {
+  margin-top: 2em;
+}
+
+.import-button {
+  padding: 0.8em 2em;
+  text-align: center;
+  color: #ffffff;
+  background-color: #f06f06;
+  border: none;
+  border-radius: 0.6em;
+  cursor: pointer;
+}

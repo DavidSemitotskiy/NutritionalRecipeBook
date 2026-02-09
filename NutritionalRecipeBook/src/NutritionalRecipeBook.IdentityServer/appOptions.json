@@ -1,0 +1,24 @@
+{
+  "IdentityOptions": {
+    "Password": {
+      "RequireDigit": true,
+      "RequireUppercase": true,
+      "RequireLowercase": true,
+      "RequireNonAlphanumeric": true,
+      "RequiredLength": 6
+    },
+    "User": {
+      "RequireUniqueEmail": true
+    },
+    "SignIn": {
+      "RequireConfirmedEmail": false
+    }
+  },
+  "ReactClientOptions": {
+    "PostLogoutRedirectUris": [ "http://localhost:3000/signout-oidc" ],
+    "RedirectUris": [
+      "http://localhost:3000/signin-oidc"
+    ],
+    "AllowedCorsOrigins": [ "http://localhost:3000" ]
+  }
+}
